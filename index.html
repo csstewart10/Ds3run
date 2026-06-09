@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Souls 3 Companion Guide & Checklist</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px 15px;
+        }
+        header {
+            text-align: center;
+            padding: 30px 0 20px 0;
+            border-bottom: 2px solid #3d3526;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #d4b373;
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            color: #8a8a8a;
+            font-size: 14px;
+            margin: 0;
+        }
+        .nav-tabs {
+            display: flex;
+            overflow-x: auto;
+            background: #262626;
+            padding: 5px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border: 1px solid #333;
+        }
+        .nav-tab {
+            padding: 10px 15px;
+            color: #aaa;
+            text-decoration: none;
+            white-space: nowrap;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 6px;
+            margin-right: 5px;
+        }
+        .nav-tab.active {
+            background: #d4b373;
+            color: #1a1a1a;
+        }
+        .section-card {
+            background: #242424;
+            border-radius: 8px;
+            border: 1px solid #3d3526;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        h2 {
+            color: #d4b373;
+            font-size: 20px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #3d3526;
+            padding-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .zone-num {
+            font-size: 14px;
+            color: #8a8a8a;
+            background: #1a1a1a;
+            padding: 2px 8px;
+            border-radius: 4px;
+            border: 1px solid #333;
+        }
+        .item-group {
+            margin-bottom: 18px;
+        }
+        .item-group:last-child {
+            margin-bottom: 0;
+        }
+        .group-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #d4b373;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-weight: bold;
+            opacity: 0.8;
+        }
+        .checkbox-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            cursor: pointer;
+            padding: 4px 0;
+        }
+        .checkbox-item input[type="checkbox"] {
+            margin-top: 4px;
+            margin-right: 12px;
+            width: 18px;
+            height: 18px;
+            accent-color: #d4b373;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .item-text {
+            font-size: 14.5px;
+            color: #cccccc;
+        }
+        .fail-state {
+            background: #331c1c;
+            border-left: 4px solid #cc3333;
+            padding: 10px 12px;
+            border-radius: 0 4px 4px 0;
+            margin-top: 10px;
+            font-size: 13.5px;
+            color: #e6b8b8;
+        }
+        .fail-state strong {
+            color: #ff4d4d;
+        }
+        .guide-list {
+            padding-left: 20px;
+            margin: 8px 0;
+        }
+        .guide-list li {
+            margin-bottom: 8px;
+            font-size: 14.5px;
+        }
+        .highlight {
+            color: #d4b373;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dark Souls 3 Companion</h1>
+            <p class="subtitle">Zone Checklist, Dex Knight Optimization & Quest Tracker</p>
+        </header>
+
+        <div class="nav-tabs">
+            <a href="#zone-checklist" class="nav-tab active">Zone Checklist</a>
+            <a href="#knight-build" class="nav-tab">Knight Build</a>
+            <a href="#npc-merchants" class="nav-tab">Merchant Delivery</a>
+            <a href="#dlc-quests" class="nav-tab">DLC Quests</a>
+        </div>
+
+        <div id="zone-checklist">
+            <!-- 1. CEMETERY OF ASH -->
+            <div class="section-card">
+                <h2>Cemetery of Ash & Firelink Shrine <span class="zone-num">Zone 01</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Found on the roof rafters of Firelink Shrine (accessible early via the tree-jump exploit or by buying the 20,000 soul Tower Key).</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Londor Braille Divine Tome:</span> Purchased from Yuria of Londor for 5,000 souls after she replaces Yoel in Firelink Shrine.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Hawkwood:</strong> Speak with him inside the Shrine to receive the "Collapse" gesture.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Leonhard:</strong> Appears next to Lothric's High Throne after lighting the "Tower on the Wall" bonfire. Talk to him for 5x Cracked Red Eye Orbs.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Shrine Handmaid: Do not attack or kill her. Doing so permanently increases her vendor prices for the rest of the playthrough.
+                </div>
+            </div>
+
+            <!-- 2. HIGH WALL OF LOTHRIC -->
+            <div class="section-card">
+                <h2>High Wall of Lothric <span class="zone-num">Zone 02</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Resting on an anvil in the lower room of the large high-wall building where the Cell Key is located.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Greirat:</strong> Use the Cell Key to free him from his dungeon below the "Tower on the Wall" bonfire. Accept his request to deliver the Blue Tearstone Ring.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>High Priestess Emma:</strong> Speak to her in the cathedral opposite Vordt's boss arena to receive the "Way of Blue" covenant and the Small Lothric Banner.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Emma: Killing Emma prematurely will instantly trigger the late-game Dancer of the Boreal Valley boss fight.
+                </div>
+            </div>
+
+            <!-- 3. UNDEAD SETTLEMENT -->
+            <div class="section-card">
+                <h2>Undead Settlement <span class="zone-num">Zone 03</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Located at the base of the large burning bonfire tree where a crowd of hollows worships an Evangelist.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">On a broken stone overlook near the Dilapidated Bridge bonfire, directly inside the zone targeted by the Giant's arrows.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Yoel of Londor:</strong> Speak with him among the dead pilgrims at the beginning of the broken bridge structure to recruit him to Firelink.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Greirat:</strong> Loot "Loretta's Bone" from a hanging corpse on a balcony near the first Evangelist tree. Deliver it to him in Firelink, reload, and talk to him to unlock the "Curl Up" gesture.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Cornyx:</strong> Free him from his iron cage on top of the building directly above the Cliff Underside bonfire.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Siegward of Catarina:</strong> Meet him inside the elevator tower. Ride up, speak to the Giant, then ride down and roll off halfway onto a wooden ledge. Help him defeat the Fire Demon to gain a Siegbräu and advance.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Irina & Eygon:</strong> Collect the Mortician's Ashes near the Giant's firing zone. Give them to the Handmaid, buy the Grave Key, and unlock the sewer door past the Dilapidated Bridge to free Irina. Talk to Eygon outside.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Invasions</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Holy Knight Hodrick:</strong> Invades in the cemetery area targetable by the Giant's arrows while you are Embered. Unlocks Mound-Makers covenant early.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Mound-Makers Lockout: Defeating the Curse-Rotted Greatwood before using the cage-bearer hollow to meet Hodrick locks out joining the Mound-Makers covenant early.
+                </div>
+            </div>
+
+            <!-- 4. ROAD OF SACRIFICES -->
+            <div class="section-card">
+                <h2>Road of Sacrifices <span class="zone-num">Zone 04</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Found tucked to the left of the opening archway building past the Halfway Fortress bonfire, guarded by two Lycanthrope Hunters.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Braille Divine Tome of Carim:</span> Right before crossing the stone bridge leading to the building with the Corvian Storyteller, drop down onto a ledge on the right side and look inside the dark cavern guarded by two dogs.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Great Swamp Pyromancy Tome:</span> Submerged in the deep swamp water close to the giant crabs near the Keep Ruins entrance.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Anri & Horace:</strong> Exhaust all dialogue with them at the Halfway Fortress bonfire. Horace rewards you with the "Blue Sentinels" covenant item.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Orbeck of Vinheim:</strong> Located on the upper ruined floor right before the Crystal Sage boss. Requires at least 10 Intelligence to recruit.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Invasions</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Yellowfinger Heysel:</strong> Invades in the marshy waters between the giant crabs while you are Embered.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Orbeck's Expiry: If you recruit Orbeck to Firelink and defeat any two bosses without giving him at least one Magic Scroll, he will permanently leave your game.
+                </div>
+            </div>
+
+            <!-- 5. CATHEDRAL OF THE DEEP -->
+            <div class="section-card">
+                <h2>Cathedral of the Deep <span class="zone-num">Zone 05</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Sitting outside the Cleansing Chapel bonfire room, right in front of a monument where multiple hollows pray.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Located on a corpse resting over a cliff ledge inside the cemetery zone where the Cathedral Giant hurls giant spears.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Vendor Ashes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Paladin's Ashes:</span> Down a narrow side-path located right before descending the mountain trail to the Cleansing Chapel entrance.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Deep Braille Divine Tome:</span> Dropped by a Mimic chest on the lower level of the cathedral interior, near the room with the deep water/altar.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Siegward:</strong> After opening the massive blue front double doors of the Cathedral interior, return to the stone well outside the Cleansing Chapel to find him trapped without his armor.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Patches:</strong> Found inside the Cathedral disguised in Catarina armor. If he isn't there, buy the 20k Tower Key and explore the Firelink Bell Tower elevator. Purchase Siegward's armor back.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Siegward Rescue:</strong> Toss the purchased Catarina Armor down the Cleansing Chapel well to rescue Siegward.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Rosaria:</strong> Drop down from the ceiling rafters to find the Rosaria's Fingers covenant chamber.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Invasions</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Longfinger Kirk:</strong> Invades on the flooded ground floor of the cathedral's inner sanctuary floor, between the two giants.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Sirris Quest Failure: Do NOT turn in any Pale Tongues to Rosaria or equip the Rosaria's Fingers covenant badge if you want to complete Sirris's quest. Doing either permanently breaks Sirris's quest.
+                </div>
+            </div>
+
+            <!-- 6. FARRON KEEP -->
+            <div class="section-card">
+                <h2>Farron Keep <span class="zone-num">Zone 06</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Found on a half-submerged corpse sitting near a broken stone archway close to the path leading to the Farron Keep Perimeter.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Located inside a small flooded stone tower guarded by slugs, sitting directly next to the Keep Ruins bonfire.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Vendor Ashes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Dreamchaser's Ashes:</span> Hidden behind an illusory wall near the Old Wolf of Farron covenant bonfire ladder. (Give to Handmaid to advance Sirris).</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Sage's Scroll:</span> Near the far left stone wall of the poison swamp, close to a cluster of dead mushroom corpses.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Golden Scroll:</span> Tucked inside an alcove on the far right boundary edge of the swamp, guarded by a group of Basilisk frogs.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Invasions</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Yellowfinger Heysel:</strong> Invades a second time near the deep marsh staircase tower that leads to the three flame-lit gates.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Yoel's Deadline: You must use Yoel to "Draw Out True Strength" 5 times before crossing into the Abyss Watchers boss arena. If you kill the Watchers first, Yoel dies, Yuria will not arrive, and the Lord of Hollows ending is locked out.
+                </div>
+            </div>
+
+            <!-- 7. CATACOMBS OF CARTHUS -->
+            <div class="section-card">
+                <h2>Catacombs of Carthus <span class="zone-num">Zone 07</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Dropped by the first skeleton bone-ball after you assassinate the skeleton mage wearing a hat hidden around the staircase corner.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Carthus Pyromancy Tome:</span> Found on a ledge / side corridor right at the entrance of the Catacombs, before descending into the main skeleton rooms.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Grave Warden Pyromancy Tome:</span> Found sitting directly on the ground inside the High Lord Wolnir boss arena floor (grab before or during the fight).</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Anri:</strong> Found twice in the Catacombs. First down a side corridor before the first rolling bone ball. Second on a ledge overlooking the long rope bridge before Wolnir. Exhaust all dialogue both times.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Invasions</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Knight Slayer Tsorig:</strong> Invades in the long sewer corridor lined with rats and a rolling bone ball.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Bridge Sequence: Speak to Anri on the ledge overlooking the rope bridge BEFORE destroying the bridge and dropping down to Smouldering Lake to prevent breaking quest flags.
+                </div>
+            </div>
+
+            <!-- 8. SMOULDERING LAKE -->
+            <div class="section-card">
+                <h2>Smouldering Lake (Optional) <span class="zone-num">Zone 08</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Tucked behind an illusory wall inside the Demon Ruins maze tunnels, right next to the Old King's Antechamber bonfire.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Shard 1: Dropped automatically by slaying the giant Carthus Sandworm in front of the Old Demon King boss fog gate.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Shard 2: Found on a corpse resting in the back room of the lower Demon Ruins hallways, guarded by a Flame Burrower.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Izalith Pyromancy Tome:</span> Located in the corridor room adjacent to the Old King's Antechamber bonfire.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Quelana Pyromancy Tome:</span> Behind an illusory wall in the winding hallway corridors of the Demon Ruins (near a patch of lava / giant dead spider).</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Horace the Hushed:</strong> Found hostile in the hidden cavern at the far back right of the lake water. You MUST kill him.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Anri's Tragic End: If you tell Anri where Horace is BEFORE you go down and kill him, Horace will murder Anri, instantly failing their questline. Only reveal the location after Horace is dead.
+                </div>
+            </div>
+
+            <!-- 9. IRITHYLL OF THE BOREAL VALLEY -->
+            <div class="section-card">
+                <h2>Irithyll of the Boreal Valley <span class="zone-num">Zone 09</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">From the Church of Yorshka bonfire, exit down the dark stairs into the graveyard/civilian area; the shard is behind a stone altar structure outside.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Sirris:</strong> Return to the Irithyll entrance bridge after resting. Interact with her summon sign on the floor to help her slay Creighton the Wanderer.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Anri:</strong> Talk to Anri inside the Church of Yorshka bonfire room to get the "Quiet Resolve" gesture.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Siegward:</strong> Found sitting by the kitchen fireplace above the flooded Irithyll lake. Exhaust his dialogue to ensure he transitions to the dungeon.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Greirat:</strong> Send him to pillage Irithyll ONLY if Siegward is currently inside the kitchen OR if Patches still retains the Catarina armor in his inventory.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Invasions</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Creighton the Wanderer:</strong> Invades in the graveyard behind the Church of Yorshka (Only triggers if you successfully aided Sirris on the bridge first).</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Alva, Seeker of the Spurned:</strong> Invades on the stone steps leading down into the entrance of Irithyll Dungeon while Embered.</span>
+                    </label>
+                </div>
+                <div class="fail-state">
+                    <strong>❗ CRITICAL FAIL STATE:</strong> Greirat's Death: If you step foot into Irithyll Dungeon before defeating a major boss (like Pontiff) while Greirat is out pillaging, Siegward leaves the kitchen. Without anyone to watch over him, Greirat dies in the sewers.<br><br>
+                    <strong>Anri's Assassination Split (Pilgrim Statue):</strong><br>
+                    - For Lord of Hollows Ending: Leave the pilgrim completely alone.<br>
+                    - To Save Anri: Strike and kill the pilgrim statue in the corner.
+                </div>
+            </div>
+
+            <!-- 10. ANOR LONDO -->
+            <div class="section-card">
+                <h2>Anor Londo <span class="zone-num">Zone 10</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Stowed inside a chest on the far left floor of the giant main Anor Londo cathedral hall (right before the Aldrich boss fog gate).</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Anri (Saved Route):</strong> If you killed the assassin pilgrim in Irithyll, interact with Anri's summon sign outside the main Anor Londo doors to help them defeat Aldrich.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Anri (Lord of Hollows Route):</strong> If the pilgrim lived, talk to Yuria at Firelink, then go to the Darkmoon Tomb hidden area under the rotating tower to complete the wedding ceremony.</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 11. IRITHYLL DUNGEON & PROFANED CAPITAL -->
+            <div class="section-card">
+                <h2>Irithyll Dungeon & Profaned Capital <span class="zone-num">Zone 11</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Dropped by a Mimic chest hidden in the room packed with sleeping Jailers right outside the Giant's pit area.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Located directly on a corpse sitting right next to the Profaned Capital bonfire.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Vendor Ashes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Xanthous Ashes:</span> Sitting inside a jail cell in the lower room lined with numerous patrolling Jailers.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Prisoner Chief's Ashes:</span> Found in a locked cell near the edge of the Giant's pit. Requires the Jailer's Key Keyring from the Profaned Capital.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Logan's Scroll:</span> Dropped by defeating the hostile Court Sorcerer NPC on the roof of the building in the Profaned Capital toxic swamp.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">NPC Quests & Milestones</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Siegward:</strong> Use the Old Cell Key (found in the dungeon sewers) to unlock his cell window overlooking the Profaned Capital swamp to free him for Yhorm.</span>
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><strong>Karla:</strong> Locked in a cell at the bottom floor of the main Jailer patrol room. Free her using the Jailer's Key Keyring.</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 12. LOTHRIC CASTLE & CONSUMED KING'S GARDEN -->
+            <div class="section-card">
+                <h2>Lothric Castle & Consumed King's Garden <span class="zone-num">Zone 12</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Consumed King's Garden: On a raised stone platform halfway down the elevator shortcut shaft leading down to the toxic garden swamp floor.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Resting on a corpse hanging off the side of the stone bridge right before the Dragonslayer Armour boss fog gate.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Braille Divine Tome of Lothric:</span> Found by dropping through a broken rafter railing into a lower side room just outside the Dragonslayer Armour boss room courtyard.</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 13. GRAND ARCHIVES -->
+            <div class="section-card">
+                <h2>Grand Archives <span class="zone-num">Zone 13</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Estus Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Located on the outdoor stone rooftop paths near the pinnacle of the archives, close to where the three Golden Winged Knights patrol.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Undead Bone Shards</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text">Located on a corpse in an armchair, found by exploring the outer balconies of the upper archives before reaching the final bridge shortcut.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Vendor Ashes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Grand Archives Ashes:</span> Found on a corpse right on the exterior roofs of the Grand Archives after passing the window shortcuts.</span>
+                    </label>
+                </div>
+                <div class="item-group">
+                    <div class="group-title">Spell Scrolls & Tomes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Crystal Scroll:</span> Dropped automatically upon defeating the Crystal Sage miniboss who teleports around the interior floors of the Archives.</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 14. UNTENDED GRAVES (OPTIONAL) -->
+            <div class="section-card">
+                <h2>Untended Graves (Optional) <span class="zone-num">Zone 14</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Vendor Ashes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Hollow Ashes:</span> Found tucked in the corner corridor where Yoel/Yuria usually stand in the Dark Firelink Shrine.</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- 15. ARCHDRAGON PEAK (OPTIONAL) -->
+            <div class="section-card">
+                <h2>Archdragon Peak (Optional) <span class="zone-num">Zone 15</span></h2>
+                <div class="item-group">
+                    <div class="group-title">Vendor Ashes</div>
+                    <label class="checkbox-item">
+                        <input type="checkbox">
+                        <span class="item-text"><span class="highlight">Dragon Chaser's Ashes:</span> Located on a cliffside path near the Great Belfry bonfire, just before the path leading up to the Twinkling Dragon Stone.</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div id="knight-build" style="display: block; margin-top: 20px;">
+            <div class="section-card">
+                <h2>Specialized Knight Build Gear Blueprint</h2>
+                <p>An optimized progression setup tailored for agility, weapon buffs, and maximum soul optimization.</p>
+                
+                <div class="item-group">
+                    <div class="group-title">Primary Weapons</div>
+                    <ul class="guide-list">
+                        <li><span class="highlight">Lothric Knight Sword:</span> Described as the best straight sword in the game. Infused with a <strong>Sharp Gem</strong> to grant it an S-scaling in Dexterity.</li>
+                        <li><span class="highlight">Dagger:</span> Purchased early from Firelink Shrine. Used primarily for its Quickstep Weapon Art to dash through heavy swamp environments.</li>
+                    </ul>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Shield Strategy (Combat vs. Economy)</div>
+                    <ul class="guide-list">
+                        <li><span class="highlight">Grass Crest Shield:</span> A medium shield equipped for its passive stamina regeneration buff, allowing for maximum attack spamming.</li>
+                        <li><span class="highlight">Shield of Want:</span> A passive soul-boosting medium shield that grants an additional 20% more souls when held.</li>
+                    </ul>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Armor Setup</div>
+                    <ul class="guide-list">
+                        <li><span class="highlight">Champion Gundyr's Set:</span> Highly praised for defensive capabilities and damage negation. To manage weight and maintain a mid-roll, start with the Champion's Armor (Chest Piece), then complete the set with Gundyr's Helm once Endurance is high enough.</li>
+                    </ul>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Rings Blueprint</div>
+                    <ul class="guide-list">
+                        <li><span class="highlight">Covetous Silver Serpent Ring / +3 variant:</span> Found early via the Firelink tree-jump trick (upgraded in DLC) to increase soul yields from fallen enemies.</li>
+                        <li><span class="highlight">Lloyd's Sword Ring:</span> Found in the Cathedral of the Deep; boosts attack power when health is at maximum capacity.</li>
+                        <li><span class="highlight">Pontiff's Right Eye:</span> Dropped by the Sulyvahn's Beast on the Irithyll bridge. The most important ring for the run as it increases attack power with successive strikes.</li>
+                        <li><span class="highlight">Hornet Ring:</span> Collected in the Untended Graves to significantly boost critical/riposte damage after parries or backstabs.</li>
+                        <li><span class="highlight">Ring of Favor +3:</span> Acquired in the Ringed City DLC for massive boosts to maximum health, stamina, and equipment load capacity.</li>
+                    </ul>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Temporary Items & Consumables</div>
+                    <ul class="guide-list">
+                        <li><span class="highlight">Symbol of Avarice (Mimic Head):</span> Farmed using Undead Hunter Charms early on. Swapped onto the head immediately as a boss dies for a 50% soul-gain bonus.</li>
+                        <li><span class="highlight">Resins & Greases:</span> Element buffs heavily utilized after unlocking the Xanthous Ashes. Includes Gold Pine Resin (Lightning), Charcoal Pine Resin (Fire), Human Pine Resin (Dark), and Carthus Rouge (Bleed).</li>
+                        <li><span class="highlight">Green Blossom:</span> Consumed periodically to temporarily accelerate stamina recovery.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="npc-merchants" style="display: block; margin-top: 20px;">
+            <div class="section-card">
+                <h2>Merchant Tomes & Scrolls Delivery</h2>
+                <p>Deliver your collected items to the correct trainers to expand inventory and progress quests seamlessly.</p>
+                
+                <div class="item-group">
+                    <div class="group-title">Orbeck of Vinheim (Sorceries)</div>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Sage's Scroll (Farron Keep)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Golden Scroll (Farron Keep)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Logan's Scroll (Profaned Capital)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Crystal Scroll (Grand Archives)</span></label>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Cornyx of the Great Swamp (Pyromancies)</div>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Great Swamp Pyromancy Tome (Road of Sacrifices)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Carthus Pyromancy Tome (Catacombs of Carthus)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Izalith Pyromancy Tome (Smouldering Lake)</span></label>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Irina of Carim (Miracles - Safe Route)</div>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Braille Divine Tome of Carim (Road of Sacrifices)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Braille Divine Tome of Lothric (Lothric Castle)</span></label>
+                    <div style="font-size: 12px; color: #ffaa00; margin-top: 5px;">⚠️ Handing Irina Dark Tomes (Deep/Londor) triggers her bad path.</div>
+                </div>
+
+                <div class="item-group">
+                    <div class="group-title">Karla the Witch (Dark / Forbidden Spells)</div>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Deep Braille Divine Tome (Cathedral of the Deep)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Londor Braille Divine Tome (Firelink Shrine - Yuria)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Quelana Pyromancy Tome (Smouldering Lake)</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text">Grave Warden Pyromancy Tome (Catacombs of Carthus)</span></label>
+                </div>
+            </div>
+        </div>
+
+        <div id="dlc-quests" style="display: block; margin-top: 20px;">
+            <div class="section-card">
+                <h2>The Ringed City DLC Questlines</h2>
+                
+                <div class="item-group">
+                    <div class="group-title">Lapp's Questline Steps</div>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 1:</strong> Talk completely to Lapp on the fallen pillar near the Dreg Heap bonfire.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 2:</strong> Speak at Earthen Peak Ruins bonfire. (He gives or leaves a Titanite Slab in the swamp).</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 3:</strong> Talk to him thoroughly at the Ringed Inner Wall balcony.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 4:</strong> Find him in the swamp circular room; he requests the Purging Monument location.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 5:</strong> Solve "Humanity Show Your Face" puzzle, find the Monument, and share its location with him.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 6:</strong> Meet him at the Shared Grave bridge shortcut to trigger his classic trick cutscene.</span></label>
+                    <div class="fail-state"><strong>❗ FAIL STATE:</strong> Defeating Slave Knight Gael before providing the Purging Monument location permanently freezes Lapp's progress.</div>
+                </div>
+
+                <div class="item-group" style="margin-top: 20px;">
+                    <div class="group-title">Shira's Questline Steps</div>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 1:</strong> Talk through the massive locked doors at the top of the Ringed City staircase. Accept her request to put Darkeater Midir to rest to receive the Sacred Chime of Filianore.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 2:</strong> Fight Midir on the bridge, then fully defeat him in his lower optional arena. Return and report your success to her.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 3:</strong> Advance and touch Princess Filianore's egg to trigger the ruined wasteland transition.</span></label>
+                    <label class="checkbox-item"><input type="checkbox"><span class="item-text"><strong>Step 4:</strong> Locate her invading phantom on the right flank of the desert ruins. Defeat her for the Crucifix of the Mad King and her armor.</span></label>
+                    <div class="fail-state"><strong>❗ FAIL STATE:</strong> Touching Princess Filianore's egg before interacting with Shira at her door prevents accepting her quest and locks out early dialogue rewards.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
